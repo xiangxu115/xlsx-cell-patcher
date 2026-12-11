@@ -1,0 +1,42 @@
+{
+  "name": "xlsx-cell-patcher",
+  "version": "0.1.0",
+  "description": "Patch target cells inside .xlsx XML archives with JSZip without re-serializing styles, dropdowns, formulas, drawings, or sheet protection.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "xlsx",
+    "excel",
+    "ooxml",
+    "jszip",
+    "spreadsheet",
+    "dropdown",
+    "data-validation",
+    "browser"
+  ],
+  "author": "Xiang Xu",
+  "license": "MIT",
+  "dependencies": {
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "exceljs": "^4.4.0",
+    "typescript": "^5.7.3"
+  }
+}
