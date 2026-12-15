@@ -88,7 +88,7 @@ The test suite generates multi-tab `.xlsx` workbooks in memory and verifies SHA-
 
 ## Built for SheetShield
 
-I extracted this patcher from [SheetShield](https://sheetshield.pages.dev), a browser-local workbench for filling out enterprise Excel security questionnaires from your own `.md`/`.txt`/`.pdf` policy docs without uploading files to a server.
+I extracted this patcher from [SheetShield](https://getsheetshield.com), a browser-local workbench for filling out enterprise Excel security questionnaires from your own `.md`/`.txt`/`.pdf` policy docs without uploading files to a server.
 
 ## License
 
