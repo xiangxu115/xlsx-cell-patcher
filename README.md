@@ -1,8 +1,13 @@
 # xlsx-cell-patcher
 
+[![npm version](https://img.shields.io/npm/v/xlsx-cell-patcher.svg)](https://www.npmjs.com/package/xlsx-cell-patcher)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 Patch specific cells inside an `.xlsx` workbook with `jszip` without re-serializing `styles.xml`, `sharedStrings.xml`, drawings, conditional formatting, dropdown validations, or sheet protection.
 
 Runs in both Node.js and the browser with a single runtime dependency (`jszip`).
+
+> **Try it live in the browser (no file uploads):** Extracted from [**SheetShield**](https://getsheetshield.com/?utm_source=github&utm_medium=readme&utm_campaign=xlsx-cell-patcher), a browser-local workbench for filling out enterprise Excel security questionnaires (CAIQ, SIG, custom vendor `.xlsx` sheets) from your own `.md`/`.txt`/`.pdf` policy docs while keeping every formula, dropdown, and style byte-for-byte intact.
 
 ## Why this exists
 
@@ -21,7 +26,7 @@ An `.xlsx` file is a ZIP archive of XML parts. When you only need to write text 
 ## Usage
 
 ```bash
-npm install jszip
+npm install xlsx-cell-patcher
 ```
 
 ```ts
@@ -88,7 +93,7 @@ The test suite generates multi-tab `.xlsx` workbooks in memory and verifies SHA-
 
 ## Built for SheetShield
 
-I extracted this patcher from [SheetShield](https://getsheetshield.com), a browser-local workbench for filling out enterprise Excel security questionnaires from your own `.md`/`.txt`/`.pdf` policy docs without uploading files to a server.
+I extracted this patcher from [SheetShield](https://getsheetshield.com/?utm_source=readme&utm_medium=referral&utm_campaign=xlsx-cell-patcher), a browser-local workbench for filling out enterprise Excel security questionnaires from your own `.md`/`.txt`/`.pdf` policy docs without uploading files to a server. Try the interactive demo directly at [getsheetshield.com](https://getsheetshield.com/?utm_source=readme&utm_medium=referral&utm_campaign=xlsx-cell-patcher).
 
 ## License
 
