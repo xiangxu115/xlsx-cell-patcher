@@ -1,6 +1,6 @@
 {
   "name": "xlsx-cell-patcher",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Patch target cells inside .xlsx XML archives with JSZip without re-serializing styles, dropdowns, formulas, drawings, or sheet protection.",
   "type": "module",
   "main": "./dist/index.js",
@@ -32,6 +32,14 @@
   ],
   "author": "Xiang Xu",
   "license": "MIT",
+  "homepage": "https://getsheetshield.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiangxu115/xlsx-cell-patcher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xiangxu115/xlsx-cell-patcher/issues"
+  },
   "dependencies": {
     "jszip": "^3.10.1"
   },
